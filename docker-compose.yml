@@ -4,16 +4,18 @@ services:
   mongodb:
     image: mongo:latest
     container_name: dap-mongodb
+    command: ["--quiet"]
     expose:
       - "27017"
     volumes:
       - mongo-data:/data/db
     healthcheck:
-      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/127.0.0.1/27017"]
       interval: 10s
       timeout: 5s
       retries: 5
       start_period: 10s
+    restart: always
 
   qdrant:
     image: qdrant/qdrant:latest
@@ -22,6 +24,7 @@ services:
       - "6333"
     volumes:
       - qdrant-data:/qdrant/storage
+    restart: always
 
   dap-app:
     build: .
