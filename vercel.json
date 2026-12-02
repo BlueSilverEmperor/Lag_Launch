@@ -4,6 +4,10 @@
     {
       "src": "api/index.py",
       "use": "@vercel/python"
+    },
+    {
+      "src": "static/**",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
@@ -13,19 +17,19 @@
     },
     {
       "src": "/css/(.*)",
-      "dest": "/static/css/$1"
+      "dest": "/static/css/"
     },
     {
       "src": "/js/(.*)",
-      "dest": "/static/js/$1"
+      "dest": "/static/js/"
     },
     {
       "src": "/assets/(.*)",
-      "dest": "/static/assets/$1"
+      "dest": "/static/assets/"
     },
     {
       "src": "/static/(.*)",
-      "dest": "/static/$1"
+      "dest": "/static/"
     },
     {
       "src": "/(.*)",
