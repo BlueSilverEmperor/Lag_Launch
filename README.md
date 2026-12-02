@@ -1,5 +1,9 @@
 # WRAITH V3.5m | Multimodal AI Broadcast Anti-Piracy Intelligence Engine
 
+## Live Deployment
+
+- **Deployed App:** [https://wraith-dap.vercel.app](https://wraith-dap.vercel.app)
+
 [![AI Model](https://img.shields.io/badge/Computer%20Vision-YOLOv8%20Object%20Detection-rose.svg)](https://ultralytics.com/)
 [![Hashing](https://img.shields.io/badge/Fingerprinting-Perceptual%20Hashing%20(pHash)-amber.svg)](core/)
 [![Vision](https://img.shields.io/badge/Frame%20Extractor-OpenCV%204.8-blue.svg)](https://opencv.org/)
